@@ -4,11 +4,5 @@
     "edit": "deny",
     "bash": "ask",
     "webfetch": "allow"
-  },
-  "mcp": {
-    "serpapi": {
-      "type": "remote",
-      "url": "https://mcp.serpapi.com/07c017eb66f921a9b15869d87519f5c3f1fe4b757ce6cea4f8063e5e456d9b74/mcp"
-    }
   }
 }
